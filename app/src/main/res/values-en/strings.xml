@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Gelendzhik: My City</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_categories">Categories</string>
+    <string name="menu_about">About</string>
+    <string name="menu_settings">Settings</string>
+
+    <string name="drawer_all_categories">All categories</string>
+
+    <string name="home_title">What to see in Gelendzhik</string>
+    <string name="home_description">A compact offline guide to seaside walks, local spots, and family-friendly ideas in the city.</string>
+    <string name="home_section_title">Quick start</string>
+    <string name="home_section_text">Open a category right from the home screen or switch to the full list of recommendations.</string>
+    <string name="action_open_categories">Open all categories</string>
+    <string name="action_open_about">How the app works</string>
+
+    <string name="about_title">About the app</string>
+    <string name="about_text">The City app helps you quickly choose what to do in Gelendzhik: walk along the embankment, choose a beach, find a coffee shop, or create a family route.\n\nThe app meets all the requirements of the laboratory work. All data is stored locally, so the app does not waste resources on loading from the network.</string>
+
+    <string name="settings_title">Settings and UX</string>
+    <string name="settings_text">This version of the app does not contain any additional settings.</string>
+
+    <string name="category_screen_title">Places</string>
+    <string name="details_screen_title">Details</string>
+
+    <string name="category_beaches">Beaches</string>
+    <string name="category_parks">Parks and walks</string>
+    <string name="category_coffee">Coffee shops</string>
+    <string name="category_kids">For kids</string>
+
+    <string name="category_beaches_desc">Places for relaxing by the water, admiring the bay, and taking calm walks along the sea.</string>
+    <string name="category_parks_desc">Green routes, panoramic viewpoints, and city spots designed for slow walks.</string>
+    <string name="category_coffee_desc">Coffee places for breakfast, a short break, brunch, or a quiet meeting with friends.</string>
+    <string name="category_kids_desc">Family locations where you can spend several active and enjoyable hours.</string>
+
+    <string name="beach_central_title">Central Beach</string>
+    <string name="beach_central_desc">A wide city beach near the embankment, perfect for your first walk around the resort and an evening sunset.</string>
+    <string name="beach_sady_morey_title">Sady Morey Beach</string>
+    <string name="beach_sady_morey_desc">A calmer bay area with cleaner water, sun loungers, and a pleasant promenade nearby.</string>
+    <string name="beach_blue_bay_title">Blue Bay Beach</string>
+    <string name="beach_blue_bay_desc">A quieter location on the edge of the city, chosen for open views and fresh sea air.</string>
+    <string name="beach_tonkiy_mys_title">Tonkiy Mys Beaches</string>
+    <string name="beach_tonkiy_mys_desc">A good option for seaside walks and a more relaxed atmosphere away from the city center.</string>
+    <string name="beach_krucha_title">Krucha Viewpoint</string>
+    <string name="beach_krucha_desc">A scenic coastal stop with panoramic sea views on the way to the western part of the city.</string>
+
+    <string name="park_safari_title">Safari Park</string>
+    <string name="park_safari_desc">A large park with a cable car and panoramic views of the bay, ideal for a half-day outing.</string>
+    <string name="park_olymp_title">Olymp Park</string>
+    <string name="park_olymp_desc">An entertainment park with a mountain lift and especially impressive evening views of the city.</string>
+    <string name="park_andreevsky_title">Andreevsky Park</string>
+    <string name="park_andreevsky_desc">A calm green space for resting on benches, walking, and building a family route.</string>
+    <string name="park_embankment_title">Gelendzhik Embankment</string>
+    <string name="park_embankment_desc">The city\'s signature walking route with sea views, palms, and a long line for strolling.</string>
+    <string name="park_markotkh_title">Markotkh Ridge Trail</string>
+    <string name="park_markotkh_desc">A route for those who want to see the city from above and combine a walk with light physical activity.</string>
+
+    <string name="coffee_surf_title">Surf Coffee</string>
+    <string name="coffee_surf_desc">A bright coffee shop with a recognizable atmosphere, convenient for a short stop in the city center.</string>
+    <string name="coffee_bakery_title">Morning Bakery</string>
+    <string name="coffee_bakery_desc">A solid breakfast choice with coffee, fresh pastries, and a calm early-day rhythm.</string>
+    <string name="coffee_lobby_title">Coffee by the embankment</string>
+    <string name="coffee_lobby_desc">Great if you want to sit with a laptop, discuss plans, and take a slower break between walks.</string>
+    <string name="coffee_embankment_title">Coffee to go on the embankment</string>
+    <string name="coffee_embankment_desc">A quick option for visitors walking by the sea who want a drink without stopping for long.</string>
+    <string name="coffee_brunch_title">Central brunch cafe</string>
+    <string name="coffee_brunch_desc">A cozy place for a late breakfast, dessert, and a relaxed meeting after a walk.</string>
+
+    <string name="kids_zolotaya_bukhta_title">Golden Bay Water Park</string>
+    <string name="kids_zolotaya_bukhta_desc">One of the city\'s best-known family destinations, especially popular in the warm season.</string>
+    <string name="kids_dolphinarium_title">Dolphinarium</string>
+    <string name="kids_dolphinarium_desc">A classic family stop that fits nicely into a busy weekend plan.</string>
+    <string name="kids_oceanarium_title">Oceanarium</string>
+    <string name="kids_oceanarium_desc">A compact marine-themed space with a clear route that works well for children.</string>
+    <string name="kids_rope_park_title">Rope park</string>
+    <string name="kids_rope_park_desc">An active choice if you want not only to watch, but also to move, play, and complete small courses.</string>
+    <string name="kids_interactive_title">Interactive kids center</string>
+    <string name="kids_interactive_desc">An indoor play area with activities and workshops, useful as a backup plan for bad weather.</string>
+</resources>

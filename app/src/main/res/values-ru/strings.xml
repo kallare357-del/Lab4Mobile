@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Геленджик: мой город</string>
+
+    <string name="menu_home">Главная</string>
+    <string name="menu_categories">Категории</string>
+    <string name="menu_about">О приложении</string>
+    <string name="menu_settings">Настройки</string>
+
+    <string name="drawer_all_categories">Все категории</string>
+
+    <string name="home_title">Что посмотреть в Геленджике</string>
+    <string name="home_description">Небольшой офлайн-гид по местам для прогулок, отдыха у моря и семейных выходных.</string>
+    <string name="home_section_title">Быстрый старт</string>
+    <string name="home_section_text">Откройте нужную категорию сразу с главного экрана или перейдите к полному списку рекомендаций.</string>
+    <string name="action_open_categories">Открыть все категории</string>
+    <string name="action_open_about">Как устроено приложение</string>
+
+    <string name="about_title">О приложении</string>
+    <string name="about_text">Приложение «Город» помогает быстро выбрать, чем заняться в Геленджике: пройтись по набережной, выбрать пляж, найти кофейню или составить семейный маршрут.\n\nПриложение соответствует всем требованиям лабораторной работы. Все данные хранятся локально, поэтому приложение не тратит ресурсы на загрузку из сети.</string>
+
+    <string name="settings_title">Настройки и UX</string>
+    <string name="settings_text">Эта версия приложения не содержит дополнительных настроек.</string>
+
+    <string name="category_screen_title">Подборка мест</string>
+    <string name="details_screen_title">Детали</string>
+
+    <string name="category_beaches">Пляжи</string>
+    <string name="category_parks">Парки и прогулки</string>
+    <string name="category_coffee">Кофейни</string>
+    <string name="category_kids">Для детей</string>
+
+    <string name="category_beaches_desc">Локации для отдыха у воды, видов на бухту и спокойных прогулок вдоль моря.</string>
+    <string name="category_parks_desc">Зеленые маршруты, панорамные точки и места, где удобно гулять неспешно.</string>
+    <string name="category_coffee_desc">Кофейни для завтрака, короткой паузы, бранча или встречи с друзьями.</string>
+    <string name="category_kids_desc">Семейные места, где можно провести несколько часов активно и интересно.</string>
+
+    <string name="beach_central_title">Центральный пляж</string>
+    <string name="beach_central_desc">Широкая городская зона у набережной: удобно начать знакомство с курортом и встретить закат.</string>
+    <string name="beach_sady_morey_title">Пляж «Сады морей»</string>
+    <string name="beach_sady_morey_desc">Более спокойная часть бухты с чистой водой, лежаками и прогулочной зоной рядом.</string>
+    <string name="beach_blue_bay_title">Пляж Голубой бухты</string>
+    <string name="beach_blue_bay_desc">Локация на окраине города, куда едут за тишиной, открытым горизонтом и морским воздухом.</string>
+    <string name="beach_tonkiy_mys_title">Пляжи Тонкого мыса</string>
+    <string name="beach_tonkiy_mys_desc">Хороший выбор для прогулок у воды и более свободной атмосферы вдали от центра.</string>
+    <string name="beach_krucha_title">Смотровая у Кручи</string>
+    <string name="beach_krucha_desc">Красивый берег с панорамой моря и местом для короткой остановки по пути на западную часть города.</string>
+
+    <string name="park_safari_title">Сафари-парк</string>
+    <string name="park_safari_desc">Большой парк с канатной дорогой и видами на бухту, куда удобно ехать на половину дня.</string>
+    <string name="park_olymp_title">Парк «Олимп»</string>
+    <string name="park_olymp_desc">Развлекательный парк с подъемом на высоту и впечатляющими вечерними панорамами города.</string>
+    <string name="park_andreevsky_title">Андреевский парк</string>
+    <string name="park_andreevsky_desc">Спокойное зеленое пространство для отдыха на скамейках, прогулки и семейного маршрута.</string>
+    <string name="park_embankment_title">Геленджикская набережная</string>
+    <string name="park_embankment_desc">Самый узнаваемый прогулочный маршрут города: море, пальмы и длинная линия для пешей прогулки.</string>
+    <string name="park_markotkh_title">Тропа на Маркотхский хребет</string>
+    <string name="park_markotkh_desc">Маршрут для тех, кто хочет увидеть город сверху и совместить прогулку с легкой физической нагрузкой.</string>
+
+    <string name="coffee_surf_title">Surf Coffee</string>
+    <string name="coffee_surf_desc">Яркая кофейня с узнаваемой атмосферой, удобная для короткой паузы в центре города.</string>
+    <string name="coffee_bakery_title">Утренняя пекарня</string>
+    <string name="coffee_bakery_desc">Хорошее место для завтрака: кофе, свежая выпечка и спокойный темп в первой половине дня.</string>
+    <string name="coffee_lobby_title">Кофейня у набережной</string>
+    <string name="coffee_lobby_desc">Подходит, если хочется сесть с ноутбуком, обсудить планы и не спешить между прогулками.</string>
+    <string name="coffee_embankment_title">Кофе на набережной</string>
+    <string name="coffee_embankment_desc">Формат to-go для тех, кто гуляет вдоль моря и хочет быстро взять напиток с собой.</string>
+    <string name="coffee_brunch_title">Бранч-кафе в центре</string>
+    <string name="coffee_brunch_desc">Уютное место для позднего завтрака, десерта и спокойной встречи после прогулки.</string>
+
+    <string name="kids_zolotaya_bukhta_title">Аквапарк «Золотая бухта»</string>
+    <string name="kids_zolotaya_bukhta_desc">Один из самых известных семейных маршрутов в городе, особенно в теплый сезон.</string>
+    <string name="kids_dolphinarium_title">Дельфинарий</string>
+    <string name="kids_dolphinarium_desc">Классическая семейная локация, которую удобно включить в насыщенный выходной день.</string>
+    <string name="kids_oceanarium_title">Океанариум</string>
+    <string name="kids_oceanarium_desc">Компактное пространство с морской тематикой и понятным маршрутом, интересным для детей.</string>
+    <string name="kids_rope_park_title">Веревочный парк</string>
+    <string name="kids_rope_park_desc">Активный вариант досуга, если хочется не только смотреть, но и двигаться, играть и проходить трассы.</string>
+    <string name="kids_interactive_title">Интерактивный детский центр</string>
+    <string name="kids_interactive_desc">Закрытая площадка для игр и мастер-классов, удобная как запасной план на непогоду.</string>
+</resources>

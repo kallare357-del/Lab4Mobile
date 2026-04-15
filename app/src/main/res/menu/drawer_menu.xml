@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/drawer_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_home" />
+
+        <item
+            android:id="@+id/drawer_categories"
+            android:icon="@drawable/ic_category"
+            android:title="@string/drawer_all_categories" />
+
+        <item
+            android:id="@+id/drawer_beaches"
+            android:icon="@drawable/ic_beach"
+            android:title="@string/category_beaches" />
+
+        <item
+            android:id="@+id/drawer_parks"
+            android:icon="@drawable/ic_park"
+            android:title="@string/category_parks" />
+
+        <item
+            android:id="@+id/drawer_coffee"
+            android:icon="@drawable/ic_coffee"
+            android:title="@string/category_coffee" />
+
+        <item
+            android:id="@+id/drawer_kids"
+            android:icon="@drawable/ic_kids"
+            android:title="@string/category_kids" />
+
+        <item
+            android:id="@+id/drawer_about"
+            android:icon="@drawable/ic_info"
+            android:title="@string/menu_about" />
+
+        <item
+            android:id="@+id/drawer_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/menu_settings" />
+    </group>
+</menu>
